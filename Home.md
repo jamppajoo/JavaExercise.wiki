@@ -1,0 +1,1 @@
+Small project i made for Android programming course. App is reminder list to notify myself about my ongoings. 
